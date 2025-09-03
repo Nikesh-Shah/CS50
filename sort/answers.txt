@@ -1,0 +1,8 @@
+sort1 uses: BUBBLE
+How do you know?: sort1 repeatedly compares adjacent elements and finishes faster on nearly-sorted inputs, showing bubble sort behavior.
+
+sort2 uses: MERGE
+How do you know?: sort2 is consistently fast for all inputs, indicating a divide-and-conquer merge sort.
+
+sort3 uses: SELECTION
+How do you know?: sort3 scans the unsorted portion to find the minimum repeatedly, which is characteristic of selection sort.
